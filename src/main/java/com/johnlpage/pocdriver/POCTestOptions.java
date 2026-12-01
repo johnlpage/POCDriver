@@ -114,7 +114,7 @@ public class POCTestOptions {
 		CommandLine cmd = parser.parse(cliopt, args);
 		
 
-		if(cmd.hasOption("opsratio"))
+		if(cmd.hasOption("opratio"))
 		{
 			opsratio = true;
 		}
